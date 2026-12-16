@@ -12,12 +12,7 @@ const Navbar = () => {
 
   return (
     <header className='sticky top-0 z-50 w-full bg-[#1B1B1B]/95 backdrop-blur border-b border-white/10 text-[#9C9C9C]'>
-      <nav className='flex items-center justify-between px-6 h-16 md:justify-center md:gap-60'>
-        {/* Logo / name */}
-        <a href='#home' className='ibm-mono text-white font-semibold text-sm tracking-wide md:hidden'>
-          <span className='text-[#3F8E00]'>&lt;</span>Yvan<span className='text-[#3F8E00]'>/&gt;</span>
-        </a>
-
+      <nav className='flex items-center justify-start px-6 h-16 md:justify-center md:gap-60'>
         {/* Desktop links */}
         <ul className='hidden md:flex gap-10 text-sm ibm-mono'>
           {links.map((link) => (
@@ -29,7 +24,7 @@ const Navbar = () => {
           ))}
         </ul>
 
-        {/* Mobile menu button */}
+        {/* Mobile menu button (left side) */}
         <button
           onClick={() => setOpen(!open)}
           aria-label='Toggle menu'
