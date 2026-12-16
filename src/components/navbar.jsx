@@ -44,14 +44,13 @@ const Navbar = () => {
         }`}
       >
         <ul className='flex flex-col px-6 pb-4 ibm-mono text-sm'>
-          {links.map((link, i) => (
+          {links.map((link) => (
             <li key={link.name} className='border-t border-white/10'>
               <a
                 href={link.href}
                 onClick={() => setOpen(false)}
-                className='flex items-center gap-4 py-4 hover:text-white active:text-white'
+                className='block py-4 hover:text-white active:text-white'
               >
-                <span className='text-[#3F8E00] text-xs'>0{i + 1}</span>
                 {link.name}
               </a>
             </li>
